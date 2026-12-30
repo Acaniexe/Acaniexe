@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Acani.exe 👋
 
-<!--
-**Acaniexe/Acaniexe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a self-taught developer from England, UK, focused on game design, game engine development, and the tools that support them.
 
-Here are some ideas to get you started:
+I enjoy working close to the machine with C++, while also building web and desktop apps for real-world use.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I'm working on
+
+- 🎮 **Game engines and gameplay systems** — building and experimenting with core engine concepts
+- 🛠️ **Developer and productivity tools** — creating focused applications that solve practical problems
+- 🌱 **Always learning** — improving my C++, graphics, and software design skills
+
+## Featured projects
+
+| Project | About | Stack |
+| --- | --- | --- |
+| [BunEngine](https://github.com/Acaniexe/BunEngine) | A custom game engine project | C++ |
+| [StudyLock](https://github.com/Acaniexe/StudyLock) | A focus-oriented study application | C++ |
+| [Momentum](https://github.com/Acaniexe/Momentum) | A TypeScript application for building momentum | TypeScript |
+| [PortfolioSite](https://acaniexe.vercel.app) | My personal portfolio website | JavaScript |
+| [SDL3-Pong](https://github.com/Acaniexe/SDL3-Pong) | A Pong implementation using SDL3 | C |
+
+## Tech
+
+**Languages:** C++, C, JavaScript, TypeScript, CSS  
+**Interests:** Game engines, graphics, tooling, desktop applications, web development
+
+## Find my work
+
+- 🌐 [Portfolio](https://acaniexe.vercel.app)
+- 💻 [All repositories](https://github.com/Acaniexe?tab=repositories)
